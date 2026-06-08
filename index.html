@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Ammu Kutty ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Ambient background canvas for stars, floating hearts and rose petals -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Floating Audio Toggle Button -->
+    <div class="audio-control" id="audio-toggle" title="Toggle Romantic Music">
+        <svg viewBox="0 0 24 24">
+            <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/>
+        </svg>
+    </div>
+
+    <!-- WELCOME SCREEN -->
+    <div class="screen active" id="welcome-screen">
+        <div class="glass-panel">
+            <h1>Hi Ammu Kutty ❤️</h1>
+            <div class="typewriter-box">
+                <p class="typewriter-text" id="welcome-typewriter"></p>
+            </div>
+            <button class="btn-primary" id="start-btn">
+                <span>Start Catching My Hearts</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- MAIN GAME SCREEN -->
+    <div class="screen" id="game-screen">
+        <!-- Header Info Bar -->
+        <div class="game-header">
+            <div class="score-container">
+                <span>Hearts Caught:</span>
+                <span class="score-num" id="score-val">0</span> / 10
+            </div>
+            <div class="progress-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+            <div class="game-instructions">Drag/Swipe basket or use Left/Right arrows</div>
+        </div>
+
+        <!-- The Canvas Arena -->
+        <div class="game-arena">
+            <canvas id="game-canvas"></canvas>
+            <!-- Overlay for caught hearts messaging -->
+            <div class="message-overlay">Your smile makes my day brighter ❤️</div>
+        </div>
+
+        <!-- Progressive Story Unlock card -->
+        <div class="progress-card">
+            <div class="unlock-title">Sakthivel's Heart Unlock</div>
+            <p class="unlock-text" id="unlock-text">Collect hearts to reveal Sakthivel's letter...</p>
+        </div>
+    </div>
+
+    <!-- CINEMATIC TRANSITIONS SCREEN -->
+    <div class="screen" id="cinematic-screen">
+        <div class="cinematic-text" id="cinematic-text"></div>
+        <div class="cinematic-sub" id="cinematic-sub"></div>
+        
+        <!-- Glowing Golden Heart Lock -->
+        <div class="golden-heart-container" id="golden-heart-container" style="display: none;">
+            <div class="golden-heart"></div>
+        </div>
+    </div>
+
+    <!-- FINAL REWARD SCREEN -->
+    <div class="screen" id="reward-screen">
+        <!-- Cozy Letter Envelope Panel -->
+        <div class="letter-panel" id="letter-panel">
+            <div class="letter-header">To My Dearest Ammu Kutty...</div>
+            <div class="letter-body" id="letter-body"></div>
+            
+            <!-- Proposal area popping up after letter finishes -->
+            <div class="proposal-box" id="proposal-box">
+                <div class="proposal-question">Will you stay with me forever? ❤️</div>
+                <div class="proposal-buttons">
+                    <button class="btn-yes" id="btn-yes">Yes ❤️</button>
+                    <button class="btn-definitely" id="btn-definitely">Definitely Yes ❤️</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PROPOSAL ACCEPTED SUCCESS SCREEN -->
+    <div class="celebrate-overlay" id="celebration-overlay">
+        <div class="celebrate-card">
+            <h2>Yay! Ammu Kutty said Yes! 💖</h2>
+            <p>Sakthivel is the happiest person in the world! You have fully unlocked my heart and we are together forever. I promise to love you, cherish you, and keep making you smile. ❤️</p>
+            <br>
+            <p style="font-size: 0.95rem; color: rgba(255, 255, 255, 0.6);">Click around the screen to launch endless fireworks!</p>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="audio.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
